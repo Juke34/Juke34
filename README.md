@@ -374,11 +374,11 @@ Bioinfo – Interactive snail plots for genome assembly statistics, easily share
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [AliNe - v1.6.6](https://github.com/Juke34/AliNe/releases/tag/v1.6.6) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-2. 🎉 Merged PR [#51](https://github.com/Juke34/AliNe/pull/51) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-3. 💪 Opened PR [#51](https://github.com/Juke34/AliNe/pull/51) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-4. ❌ Closed PR [#50](https://github.com/Juke34/AliNe/pull/50) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-5. 💪 Opened PR [#50](https://github.com/Juke34/AliNe/pull/50) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
+1. 💪 Opened PR [#52](https://github.com/Juke34/AliNe/pull/52) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
+2. 🚀 Published release [AliNe - v1.6.6](https://github.com/Juke34/AliNe/releases/tag/v1.6.6) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
+3. 🎉 Merged PR [#51](https://github.com/Juke34/AliNe/pull/51) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
+4. 💪 Opened PR [#51](https://github.com/Juke34/AliNe/pull/51) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
+5. ❌ Closed PR [#50](https://github.com/Juke34/AliNe/pull/50) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
 <!--END_SECTION:activity-->
 
 ---
