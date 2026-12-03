@@ -374,11 +374,11 @@ Bioinfo – Interactive snail plots for genome assembly statistics, easily share
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [AliNe - v1.6.7](https://github.com/Juke34/AliNe/releases/tag/v1.6.7) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-2. 🎉 Merged PR [#52](https://github.com/Juke34/AliNe/pull/52) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-3. 💪 Opened PR [#52](https://github.com/Juke34/AliNe/pull/52) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-4. 🚀 Published release [AliNe - v1.6.6](https://github.com/Juke34/AliNe/releases/tag/v1.6.6) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-5. 🎉 Merged PR [#51](https://github.com/Juke34/AliNe/pull/51) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
+1. ℹ️ Labeled issue [#48](https://github.com/bahlolab/nf-cavalier/issues/48) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
+2. ❗ Opened issue [#48](https://github.com/bahlolab/nf-cavalier/issues/48) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
+3. ❗ Opened issue [#47](https://github.com/bahlolab/nf-cavalier/issues/47) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
+4. 🗣 Commented on [#11509](https://github.com/openjournals/joss-reviews/issues/11509#issuecomment-7345560609) in [openjournals/joss-reviews](https://github.com/openjournals/joss-reviews)
+5. 🚀 Published release [AliNe - v1.6.7](https://github.com/Juke34/AliNe/releases/tag/v1.6.7) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
 <!--END_SECTION:activity-->
 
 ---
