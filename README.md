@@ -374,11 +374,11 @@ Bioinfo – Interactive snail plots for genome assembly statistics, easily share
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#48](https://github.com/bahlolab/nf-cavalier/issues/48#issuecomment-7383154639) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
-2. ℹ️ Labeled issue [#48](https://github.com/bahlolab/nf-cavalier/issues/48) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
-3. ❗ Opened issue [#48](https://github.com/bahlolab/nf-cavalier/issues/48) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
-4. ❗ Opened issue [#47](https://github.com/bahlolab/nf-cavalier/issues/47) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
-5. 🗣 Commented on [#11509](https://github.com/openjournals/joss-reviews/issues/11509#issuecomment-7345560609) in [openjournals/joss-reviews](https://github.com/openjournals/joss-reviews)
+1. 🎉 Merged PR [#53](https://github.com/Juke34/AliNe/pull/53) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
+2. 💪 Opened PR [#53](https://github.com/Juke34/AliNe/pull/53) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
+3. 🗣 Commented on [#48](https://github.com/bahlolab/nf-cavalier/issues/48#issuecomment-7383154639) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
+4. ℹ️ Labeled issue [#48](https://github.com/bahlolab/nf-cavalier/issues/48) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
+5. ❗ Opened issue [#48](https://github.com/bahlolab/nf-cavalier/issues/48) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
 <!--END_SECTION:activity-->
 
 ---
