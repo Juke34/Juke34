@@ -357,7 +357,7 @@ A transparent and interactive database for exploring the scientific publishing l
 <img src="https://img.shields.io/github/stars/Juke34/scitlas?style=social">
 <img src="https://img.shields.io/github/forks/Juke34/scitlas?style=social">
 <br>
-<img src="https://img.shields.io/github/languages/top/Juke34/scitlas">
+<img src="https://img.shields.io/github/languages/top/Juke34/SciTLAS">
 </td>
 
 </tr>
