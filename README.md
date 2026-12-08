@@ -351,11 +351,11 @@ Bioinfo – Interactive snail plots for genome assembly statistics, easily share
 </td>
 
 <td width="33%">
-<h3><a href="https://juke34.github.io/scitlas/">SciTLAS</a></h3>
+<h3><a href="https://juke34.github.io/SciTLAS/">SciTLAS</a></h3>
 A transparent and interactive database for exploring the scientific publishing landscape.
 <br>
-<img src="https://img.shields.io/github/stars/Juke34/scitlas?style=social">
-<img src="https://img.shields.io/github/forks/Juke34/scitlas?style=social">
+<img src="https://img.shields.io/github/stars/Juke34/SciTLAS?style=social">
+<img src="https://img.shields.io/github/forks/Juke34/SciTLAS?style=social">
 <br>
 <img src="https://img.shields.io/github/languages/top/Juke34/SciTLAS">
 </td>
