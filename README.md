@@ -385,11 +385,11 @@ A transparent and interactive database for exploring the scientific publishing l
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#51](https://github.com/bahlolab/nf-cavalier/issues/51) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
-2. 🎉 Merged PR [#53](https://github.com/Juke34/AliNe/pull/53) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-3. 💪 Opened PR [#53](https://github.com/Juke34/AliNe/pull/53) in [Juke34/AliNe](https://github.com/Juke34/AliNe)
-4. 🗣 Commented on [#48](https://github.com/bahlolab/nf-cavalier/issues/48#issuecomment-7383154639) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
-5. ℹ️ Labeled issue [#48](https://github.com/bahlolab/nf-cavalier/issues/48) in [bahlolab/nf-cavalier](https://github.com/bahlolab/nf-cavalier)
+1. 🗣 Commented on [#595](https://github.com/NBISweden/AGAT/issues/595#issuecomment-7559194586) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+2. 🔒 Closed issue [#595](https://github.com/NBISweden/AGAT/issues/595) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+3. 🔒 Closed issue [#565](https://github.com/NBISweden/AGAT/issues/565) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+4. 🔒 Closed issue [#563](https://github.com/NBISweden/AGAT/issues/563) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+5. 🗣 Commented on [#580](https://github.com/NBISweden/AGAT/issues/580#issuecomment-7558728456) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
 <!--END_SECTION:activity-->
 
 ---
