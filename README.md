@@ -385,11 +385,11 @@ A transparent and interactive database for exploring the scientific publishing l
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#595](https://github.com/NBISweden/AGAT/issues/595#issuecomment-7559194586) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
-2. 🔒 Closed issue [#595](https://github.com/NBISweden/AGAT/issues/595) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
-3. 🔒 Closed issue [#565](https://github.com/NBISweden/AGAT/issues/565) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
-4. 🔒 Closed issue [#563](https://github.com/NBISweden/AGAT/issues/563) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
-5. 🗣 Commented on [#580](https://github.com/NBISweden/AGAT/issues/580#issuecomment-7558728456) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+1. 🔒 Closed issue [#594](https://github.com/NBISweden/AGAT/issues/594) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+2. 🎉 Merged PR [#614](https://github.com/NBISweden/AGAT/pull/614) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+3. 💪 Opened PR [#614](https://github.com/NBISweden/AGAT/pull/614) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+4. 🗣 Commented on [#594](https://github.com/NBISweden/AGAT/issues/594#issuecomment-7592428164) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
+5. 🗣 Commented on [#595](https://github.com/NBISweden/AGAT/issues/595#issuecomment-7559194586) in [NBISweden/AGAT](https://github.com/NBISweden/AGAT)
 <!--END_SECTION:activity-->
 
 ---
